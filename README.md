@@ -161,6 +161,6 @@ Para dúvidas ou sugestões, utilize a aba de contato na aplicação ou abra uma
 
 ---
 
-**Desenvolvido com ❤️ pela Financial Hub Team**
+**Desenvolvido com ❤️ por Guilherme Oliveira**
 
 *Seu hub financeiro tudo em um só lugar*
